@@ -1,8 +1,8 @@
 {
-  "versao": "3.0.5",
-  "minima": "2.3.1",
-  "url": "https://github.com/inovere/inovere-app/releases/download/v3.0.5/inovere-3.0.5.exe",
-  "sha256": "d6eef91e3f28e3c1a16a0fb176353ca289a8d690e7338bb5aa8d0d7473a9d8d5",
-  "mensagem": "Inovere 3.0.5: empresa de outro estado (como MG) cadastra e edita produtos da NF-e sem a exigência do cBenef, que é regra da SEFAZ-SP. Inclui tudo da 3.0.4: NF-e para todos os estados, ICMS-ST, devoluções, emissão em abas e Configurações separadas entre empresa e sistema.",
+  "versao": "3.0.6",
+  "minima": "3.0.1",
+  "url": "https://github.com/inovere/inovere-app/releases/download/v3.0.6/inovere-3.0.6.exe",
+  "sha256": "77d7b6976b0d29037267dd8608a358bea5650dbbde11fda6170e2b66e64e87d7",
+  "mensagem": "Inovere 3.0.6: NF-e do Simples Nacional já atende a NT 2026.005 (obrigatória desde 16/11) — empresas do Simples ou com pedido pendente de opção pelo IBS/CBS agora informam, por item, a atividade do Simples e a alíquota efetiva do PGDAS-D (novo campo em Configurações › NF-e); quem já emite pelo Simples pode precisar preencher esses campos na próxima nota. Também: cBenef de SP, RS e ES já vem embutido no programa (sem precisar importar) e a conferência no envio passa a valer para as três UFs; descrição automática do código de serviço e da NBS ao emitir NFS-e; tributo aproximado do IBPT agora pode consultar a API do De Olho no Imposto (com token da empresa) além da tabela .csv; cadastrar empresa a partir do certificado sem travar; buscar cliente por nome/CNPJ em vez de lista comprida; condição de pagamento com parcelas automáticas na NFS-e; exportar XML + PDF de uma nota emitida; enviar NF-e por e-mail; rascunho automático da nota; atualização mais robusta; e vários ajustes de e-mail, selo de ambiente e número da nota.",
   "novo_endereco": ""
 }
