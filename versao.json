@@ -1,8 +1,8 @@
 {
-  "versao": "3.0.6",
-  "minima": "3.0.1",
-  "url": "https://github.com/inovere/inovere-app/releases/download/v3.0.6/inovere-3.0.6.exe",
-  "sha256": "77d7b6976b0d29037267dd8608a358bea5650dbbde11fda6170e2b66e64e87d7",
-  "mensagem": "Inovere 3.0.6: NF-e do Simples Nacional já atende a NT 2026.005 (obrigatória desde 16/11) — empresas do Simples ou com pedido pendente de opção pelo IBS/CBS agora informam, por item, a atividade do Simples e a alíquota efetiva do PGDAS-D (novo campo em Configurações › NF-e); quem já emite pelo Simples pode precisar preencher esses campos na próxima nota. Também: cBenef de SP, RS e ES já vem embutido no programa (sem precisar importar) e a conferência no envio passa a valer para as três UFs; descrição automática do código de serviço e da NBS ao emitir NFS-e; tributo aproximado do IBPT agora pode consultar a API do De Olho no Imposto (com token da empresa) além da tabela .csv; cadastrar empresa a partir do certificado sem travar; buscar cliente por nome/CNPJ em vez de lista comprida; condição de pagamento com parcelas automáticas na NFS-e; exportar XML + PDF de uma nota emitida; enviar NF-e por e-mail; rascunho automático da nota; atualização mais robusta; e vários ajustes de e-mail, selo de ambiente e número da nota.",
+  "versao": "3.0.8",
+  "minima": "2.3.1",
+  "url": "https://github.com/inovere/inovere-app/releases/download/v3.0.8/inovere-3.0.8.exe",
+  "sha256": "79f456a8489a5c6bf920c6e817d1188a8bc0e5d93225362d1cb30d9817688be1",
+  "mensagem": "Inovere 3.0.8: NFS-e de empresa do Simples Nacional (ME/EPP) voltou a ter o campo \"% aproximado de tributos\" em Configurações › NFS-e — sem ele o Portal recusa a nota com o erro E0712 (o programa agora avisa antes de enviar). E-mail das recorrentes: a lista do fim da emissão diz, nota a nota, se o e-mail foi enviado ou por que não foi, e o envio passa a usar o e-mail do cadastro do cliente quando a nota saiu sem ele. Mensagem mais clara quando o arquivo do certificado foi movido ou renomeado.",
   "novo_endereco": ""
 }
